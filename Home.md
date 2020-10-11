@@ -3,13 +3,13 @@ YamlDotNet is a .NET library for YAML. YamlDotNet provides low level parsing and
 
 Currently, YamlDotNet supports version 1.1 of the YAML specification.
 
-What is YAML?
+# What is YAML?
 YAML, which stands for "YAML Ain't Markup Language", is described as "a human friendly data serialization standard for all programming languages". Like XML, it allows to represent about any kind of data in a portable, platform-independent format. Unlike XML, it is "human friendly", which means that it is easy for a human to read or produce a valid YAML document.
 
-The YamlDotNet library
+# The YamlDotNet library
 The library has now been successfully used in multiple projects and is considered fairly stable.
 
-Installing
+# Installing
 Just install the YamlDotNet NuGet package:
 
 PM> Install-Package YamlDotNet
@@ -21,12 +21,12 @@ YamlDotNet is also available on the Unity Asset Store.
 There is also a continuous integration project configured on AppVeyor where you can download the binaries:
 
 YamlDotNet Build status
-License
+# License
 The software is released under the MIT License. Before using this software, you should read the license, but basically, you are allowed to use the code in any kind of project, commercial or not, provided that you redistribute the license with the software.
 
 If you use this software, I will apreciate if you let me know, but that is not a requirement.
 
-Documentation
+# Documentation
 The documentation is a work in progress. Here is what is currently covered:
 
 An overview of the library's organization.
